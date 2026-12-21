@@ -1730,9 +1730,9 @@ dependencies = [
 
 [[package]]
 name = "shvproto"
-version = "8.1.0"
+version = "8.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a24414142559e4a9bacafe9b689255131edc690f19ce0a44947fe6ac174fbadf"
+checksum = "65dedf8e339e475fa1e75ffe2c65f41a301be1072f32ed9c53599f9a170294fe"
 dependencies = [
  "chrono",
  "const_format",
